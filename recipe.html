@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe · World Food Atlas</title>
+<meta name="description" content="A home recipe from the World Food Atlas recipe collection, with ingredients and method.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="recipes">
+<main class="recipe">
+  <p class="noprint" style="margin:18px 0 0"><a href="recipes.html">← All recipes</a></p>
+  <div id="r"><p class="muted">Loading the recipe…</p></div>
+</main><script src="data-index.js"></script>
+<script src="foodart.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script src="recipes/index.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = s => document.querySelector(s), esc = MA.esc, R = window.RECIPES || { bucket: 200 };
+  const id = parseInt(new URLSearchParams(location.search).get("id"), 10);
+  const load = src => new Promise(ok => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+  const SITE = s => s.replace(/^www\./, "");
+  if (!(id >= 0)) { $("#r").innerHTML = "<p>Recipe not found. <a href='recipes.html'>Browse all recipes</a>.</p>"; return; }
+  const b = Math.floor(id / R.bucket);
+  load("recipes/b/" + String(b).padStart(4, "0") + ".js").then(() => {
+    const r = ((window.RB || {})[b] || [])[id - b * R.bucket];
+    if (!r) { $("#r").innerHTML = "<p>Recipe not found. <a href='recipes.html'>Browse all recipes</a>.</p>"; return; }
+    r.t = (r.t || "").replace(/^\s*#?\d{3,}[\s:.\-]+/, "").trim(); if (/^\(.*\)$/.test(r.t)) r.t = r.t.slice(1, -1).trim(); r.t = r.t.replace(/^[^\p{L}\p{N}]+/u, "").trim(); if ((r.t.match(/\)/g) || []).length > (r.t.match(/\(/g) || []).length) r.t = r.t.replace(/\)\s*$/, "").trim(); r.t = r.t.charAt(0).toUpperCase() + r.t.slice(1);
+    document.title = r.t + " · Recipe · World Food Atlas";
+    // join continuation lines ("-strips about 3 inches long") to the ingredient above
+    const ing = []; (r.i || []).forEach(s => { if (/^-\s*\S/.test(s) && ing.length && !/^## /.test(ing[ing.length - 1])) ing[ing.length - 1] += " " + s.replace(/^-\s*/, ""); else ing.push(s); });
+    const steps = (r.d || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => s.replace(/^(\d{1,2}[.)]|Step \d+[.:]?)\s*/i, ""));
+    const cats = (r.c || []).filter(c => c.length < 30).slice(0, 6);
+    $("#r").innerHTML = `<section class="hero"><p class="kicker">🥄 Recipe</p><h1>${esc(r.t)}</h1>
+      <div class="meta">${r.y && !/^yield$/i.test(r.y) ? `<span>🍽️ ${esc(r.y)}</span>` : ""}${cats.map(c => `<span>${esc(c)}</span>`).join("")}<span>🧾 ${ing.filter(s => !/^## /.test(s)).length} ingredients</span></div></section>
+      <div class="rgrid"><div class="tpanel"><h2>Ingredients</h2><ul>${ing.map(s => /^## /.test(s) ? `<li class="sec">${esc(s.slice(3))}</li>` : `<li>${esc(s)}</li>`).join("")}</ul></div>
+      <div class="tpanel"><h2>Method</h2><ol>${steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol></div></div>
+      <div class="tpanel" style="font-size:13.5px"><p style="margin:0">${r.by ? `Recipe by: ${esc(r.by)}. ` : ""}From the <b>${esc(SITE(r.site))}</b> collection of home recipes shared online. Shown as originally written; check temperatures and allergens before cooking. <a href="about.html#recipes">About the recipe sources</a>.</p>
+      <p class="noprint" style="margin:10px 0 0"><button type="button" class="btn" onclick="print()">🖨️ Print</button> <a class="btn" style="background:var(--surface2)" href="recipes.html?q=${encodeURIComponent(r.t.split(/[(,-]/)[0].trim())}">Similar recipes</a></p></div>`;
+  });
+})();
+</script><script src="chat.js" data-site="World Food Atlas" data-repo="enzo-bet/world-food-atlas" data-repo-id="R_kgDOWEQ7aQ" data-category="General" data-category-id="DIC_kwDOWEQ7ac4DMfQR" defer></script>
+<script src="atlas-links.js" data-site="food" defer></script>
+</body>
+</html>

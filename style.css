@@ -653,3 +653,13 @@ body { background: radial-gradient(1100px 600px at 80% -10%, rgba(255,107,61,.15
 .nav-link.on { background: var(--accent); }
 .cover.cart { background: radial-gradient(120% 90% at 50% 15%, #5a3520, #1d120b 70%); }
 
+
+/* recipes */
+.drecs { margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: var(--surface2); border: 1px solid var(--border-soft); } .drecs h4 { margin: 0 0 8px; font-size: 15px; } .drecs div { display: flex; flex-wrap: wrap; gap: 6px; } .drecs div a { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--text); text-decoration: none; } .drecs div a:hover { border-color: var(--accent); }
+.rgroups { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; } .rgroups button { text-align: left; padding: 12px 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border-soft); color: inherit; font: 600 14px var(--sans); cursor: pointer; } .rgroups button.on { border-color: var(--accent); background: var(--surface2); } .rgroups small { display: block; color: var(--muted); font-weight: 500; margin-top: 2px; }
+.rlist { columns: 3 260px; column-gap: 20px; margin-top: 12px; } .rlist a { display: block; padding: 4px 0; color: var(--text); text-decoration: none; break-inside: avoid; font-size: 14px; } .rlist a:hover { color: var(--accent2); }
+.recipe { max-width: 860px; margin: 0 auto; } .recipe .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; } .recipe .meta span { font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--surface2); }
+.rgrid { display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: 22px; } @media (max-width: 720px) { .rgrid { grid-template-columns: 1fr; } }
+.rgrid ul { padding-left: 18px; margin: 0; } .rgrid li { margin: 4px 0; } .rgrid li.sec { list-style: none; margin-left: -18px; font-weight: 700; color: var(--accent2); margin-top: 10px; } .rgrid ol { padding-left: 20px; margin: 0; } .rgrid ol li { margin: 0 0 10px; line-height: 1.6; }
+@media print { header.site, footer.site, .noprint, #chatfab, .chat-panel, .atlas-links { display: none !important; } body { background: #fff; color: #000; } }
+

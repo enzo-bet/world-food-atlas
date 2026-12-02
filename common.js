@@ -92,12 +92,15 @@
       <div><p class="kicker">${K[1]} ${esc(info.n || K[0])}</p><h2>${esc(nm(x))}</h2>
       ${isMath(x[6]) ? `<div class="dformula">${mathHtml(x[6], true)}</div>` : ""}
       <div class="dabout" id="dabout">${x[4] ? `<p class="muted">Loading a short explanation…</p>` : ""}</div>
-      ${rows}<div class="links">${links(k, x)}</div>
+      ${rows}<div class="links">${links(k, x)}</div><div id="drec"></div>
       ${x[3] ? `<p class="muted" style="font-size:11.5px;margin-top:10px">Picture: <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(x[3].replace(/^~/, ""))}" target="_blank" rel="noopener">${esc(x[3].replace(/^~/, ""))}</a> (Wikimedia Commons, free licence)</p>` : ""}
       <p class="muted" style="font-size:11.5px">Facts from <a href="https://www.wikidata.org/wiki/Q${x[1]}" target="_blank" rel="noopener">Wikidata Q${x[1]}</a>${x[4] ? ` and the explanation from <a href="${wikiUrl(x)}" target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA)` : ""}; check the sources for anything important.</p></div></div>`;
     m.hidden = false; document.body.classList.add("modal-open");
     summary(x[4]).then(s => { const d = document.getElementById("dabout"); if (!d || document.querySelector("#dbody h2").textContent !== nm(x)) return;
       d.innerHTML = s && s.extract ? `<p>${esc(s.extract)}</p><a class="more" href="${wikiUrl(x)}" target="_blank" rel="noopener">Read the full article →</a>` : ""; });
+    // recipes from the recipe collection whose titles name this dish
+    (window.DISH_RECIPES ? Promise.resolve() : new Promise(ok => { const s = document.createElement("script"); s.src = "recipes/dishmap.js"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); })).then(() => { const L = (window.DISH_RECIPES || {})[x[1]], d = document.getElementById("drec"); if (!L || !d || document.querySelector("#dbody h2").textContent !== nm(x)) return;
+      d.innerHTML = `<div class="drecs"><h4>🥄 Recipes for ${esc(nm(x))} <small class="muted">${L.length}${L.length >= 24 ? "+" : ""}</small></h4><div>${L.slice(0, 12).map(([id, t]) => `<a href="recipe.html?id=${id}">${esc(t)}</a>`).join("")}</div><a class="more" href="recipes.html?q=${encodeURIComponent(nm(x))}">Search all recipes →</a></div>`; });
     function close() { m.hidden = true; document.body.classList.remove("modal-open"); }
   }
   // load a kind's full list once (data-<kind>.js), then open any of its entries
@@ -119,7 +122,7 @@
   window.MA = { nm, GNAME, NUM, numTxt, flag, clean, esc, hue, KINDS, GROUPS, GICON, card, detail, commons, fmtN, first, yearTxt, open, loadKind, surprise, mathHtml, isMath };
 
   const page = document.body.dataset.page;
-  const EXTRA = [["menu.html", "🍽️ World menu", "menu"], ["quiz.html", "❓ Quizzes", "quiz"], ["learn-online.html", "🌐 Learn online", "online"]];
+  const EXTRA = [["recipes.html", "🥄 Recipes", "recipes"], ["menu.html", "🍽️ World menu", "menu"], ["quiz.html", "❓ Quizzes", "quiz"], ["learn-online.html", "🌐 Learn online", "online"]];
   document.body.insertAdjacentHTML("afterbegin", `<header class="site"><a class="logo" href="index.html"><img src="logo.svg" alt="" width="40" height="40"> WORLD FOOD <b>ATLAS</b></a>
     <nav><a class="nav-link${page === "home" ? " on" : ""}" href="index.html">Home</a>
       <span class="nav-g"><a class="nav-link${KINDS[page] ? " on" : ""}" href="index.html#groups">🍲 Explore</a><span class="nav-menu mega">${GROUPS.map(g => `<div><a class="mg" href="index.html#g-${g}">${GICON[g]} ${GNAME[g]}</a>${Object.entries(KINDS).filter(([, v]) => v[3] === g).map(([k, v]) => `<a href="browse.html?kind=${k}">${v[0]}</a>`).join("")}</div>`).join("")}</span></span>

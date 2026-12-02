@@ -17,7 +17,7 @@
     <div class="khero-text">
       <p class="kicker">Free · Dishes · Cuisines · Desserts · Cheese · Wine · Chefs</p>
       <h1>What the world <span class="grad">eats and drinks</span></h1>
-      <p class="lead">National dishes from every country, soups and salads, pasta, noodles and dumplings, breads and pastries, desserts and sweets, cheeses and sausages, sauces and street food, coffee, tea, wine, beer and cocktails, and the restaurants and chefs that made them famous. Click anything for its story.</p>      <div class="hsearch"><input type="search" id="hq" placeholder="Search dishes, cheeses, drinks, chefs…" aria-label="Search the whole atlas" autocomplete="off"><div class="hres" id="hres" hidden></div></div>
+      <p class="lead">Over 200,000 recipes, national dishes from every country, soups and salads, pasta, noodles and dumplings, breads and pastries, desserts and sweets, cheeses and sausages, sauces and street food, coffee, tea, wine, beer and cocktails, and the restaurants and chefs that made them famous. Click anything for its story.</p>      <div class="hsearch"><input type="search" id="hq" placeholder="Search dishes, cheeses, drinks, chefs…" aria-label="Search the whole atlas" autocomplete="off"><div class="hres" id="hres" hidden></div></div>
       <div class="qchips" id="qchips" aria-label="Search ideas"></div>
     </div>
     <div class="stack" aria-hidden="true" id="herostack"></div>
@@ -27,6 +27,7 @@
   <section class="ksec"><div class="ksech"><h2>Today's picks</h2><p class="muted" id="today"></p></div><div class="picks3" id="picks"></div></section>
   <section class="ksec"><div class="ksech"><h2>Interactive</h2></div>
     <nav class="discover" aria-label="Interactive">
+      <a href="recipes.html" style="--c:#8fd16f"><span>🥄</span><b>Recipes</b><small>Over 200,000 home recipes, from bagels to bouillabaisse</small></a>
       <a href="menu.html" style="--c:#ff6b3d"><span>🍽️</span><b>World menu</b><small>Pick a country and see its dishes, sweets, cheeses and drinks</small></a>
       <a href="quiz.html" style="--c:#f6c445"><span>❓</span><b>Quizzes</b><small>Name the dish, guess the country, cheese or dessert?</small></a>
       <a href="learn-online.html" style="--c:#8fd16f"><span>🌐</span><b>Learn online</b><small>Recipes, food history and cooking videos</small></a>
@@ -48,7 +49,7 @@
   const cnt = k => T0[k] && T0[k].count ? T0[k].count : 0;
   const total = kinds.reduce((s, k) => s + cnt(k), 0);
   const stat = (v, l) => v ? `<div><b>${v.toLocaleString("en")}</b><span>${l}</span></div>` : "";
-  $("#stats").innerHTML = stat(total, "entries") + stat(cnt("dish") + cnt("soup") + cnt("noodle"), "dishes") + stat(cnt("bread") + cnt("dessert"), "breads and desserts") + stat(cnt("cheese") + cnt("meat"), "cheeses and meats") + stat(cnt("drink") + cnt("alcohol"), "drinks") + stat(cnt("chef"), "chefs");
+  $("#stats").innerHTML = stat(total, "entries") + stat(cnt("dish") + cnt("soup") + cnt("noodle"), "dishes") + stat(cnt("bread") + cnt("dessert"), "breads and desserts") + stat(cnt("cheese") + cnt("meat"), "cheeses and meats") + stat(cnt("drink") + cnt("alcohol"), "drinks") + stat((window.RECIPES || {}).total || 210535, "recipes");
   const CH = ["Pizza", "Sushi", "Croissant", "Camembert", "Kimchi", "Ramen", "Tacos", "Champagne", "Espresso", "Gordon Ramsay"];
   $("#qchips").innerHTML = "<span>Try:</span>" + CH.map(c => `<button type="button">${esc(c)}</button>`).join("");
   $("#qchips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; $("#hq").value = b.textContent; $("#hq").focus(); $("#hq").dispatchEvent(new Event("input")); });
