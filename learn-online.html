@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn online · World Food Atlas</title>
+<meta name="description" content="The best places to learn about food online: recipes, food of the world, food history, drinks and cooking video channels.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="online">
+<main>
+  <section class="hero">
+    <p class="kicker">Learn</p>
+    <h1>Learn <span class="grad">online</span></h1>
+    <p class="lead" id="lead">For thousands of entries, browse the <a href="browse.html?kind=dish">dishes</a>, <a href="browse.html?kind=dessert">desserts</a> and <a href="browse.html?kind=cheese">cheeses</a>.</p>
+  </section>
+  <div class="toolbar">
+    <input id="oq" type="search" placeholder="Search a site or subject…" aria-label="Search learning sites">
+    <label class="chk"><input type="checkbox" id="free"> Only free</label>
+  </div>
+  <div class="fields" id="cats"></div>
+  <div id="out"></div>
+  <p class="muted" style="font-size:12.5px;margin-top:24px">"Free" means the main learning material can be used without paying; some sites also sell certificates or extras. This site isn't connected to any of them. Know a great site that's missing? Tell us on the <a href="contact.html">contact page</a>.</p>
+</main>
+<script src="data-index.js"></script>
+<script src="foodart.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { esc } = MA, $ = s => document.querySelector(s);
+  // [name, address, what it is, free (1) or partly paid (0)]
+  const SITES = {
+    "🍳 Recipes": [
+      ["BBC Good Food", "https://www.bbcgoodfood.com", "Tested recipes and cooking guides.", 1],
+      ["Allrecipes", "https://www.allrecipes.com", "Home cooks' recipes with ratings.", 1],
+      ["Serious Eats", "https://www.seriouseats.com", "Recipes and the science of cooking.", 1],
+      ["Wikibooks Cookbook", "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents", "A free, open cookbook.", 1]
+    ],
+    "🗺️ Food of the world": [
+      ["TasteAtlas", "https://www.tasteatlas.com", "A world map of traditional dishes.", 1],
+      ["UNESCO: food traditions", "https://ich.unesco.org/en/lists?text=food", "Food traditions on UNESCO's intangible heritage lists.", 1],
+      ["Atlas Obscura: Gastro Obscura", "https://www.atlasobscura.com/gastro", "Unusual foods and food history.", 1]
+    ],
+    "📚 Food history and science": [
+      ["The Food Timeline", "https://www.foodtimeline.org", "When foods were first made, with sources.", 1],
+      ["FAO", "https://www.fao.org", "The UN food and agriculture organisation.", 1]
+    ],
+    "🍷 Drinks": [
+      ["Wine Folly", "https://winefolly.com", "Clear guides to wine.", 1],
+      ["Difford's Guide", "https://www.diffordsguide.com", "Thousands of cocktail recipes and their history.", 1],
+      ["World Coffee Research", "https://worldcoffeeresearch.org", "The science of coffee.", 1]
+    ],
+    "▶️ Video channels": [
+      ["Joshua Weissman", "https://www.youtube.com/@JoshuaWeissman", "Making famous foods from scratch.", 1],
+      ["Bon Appétit", "https://www.youtube.com/@bonappetit", "Cooking techniques and food stories.", 1],
+      ["Tasting History with Max Miller", "https://www.youtube.com/@TastingHistory", "Historic recipes, cooked and explained.", 1],
+      ["Mark Wiens", "https://www.youtube.com/@MarkWiens", "Street food around the world.", 1]
+    ]
+  };  const total = Object.values(SITES).reduce((s, L) => s + L.length, 0);
+  $("#lead").insertAdjacentHTML("afterbegin", `${total} of the best places to learn on the internet, picked by subject. Most are free. `);
+  let cat = "";
+  $("#cats").innerHTML = `<button type="button" data-c="" class="on">Everything</button>` + Object.keys(SITES).map(c => `<button type="button" data-c="${esc(c)}">${esc(c)} <small>${SITES[c].length}</small></button>`).join("");
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  function render() {
+    const q = $("#oq").value.trim().toLowerCase(), free = $("#free").checked;
+    $("#out").innerHTML = Object.entries(SITES).filter(([c]) => !cat || c === cat).map(([c, L]) => {
+      const M = L.filter(s => (!free || s[3]) && (!q || (s[0] + " " + s[2] + " " + c).toLowerCase().includes(q)));
+      return M.length ? `<div class="ysec"><h2>${esc(c)}</h2></div><div class="osites">${M.map(s => `<a class="osite" href="${s[1]}" target="_blank" rel="noopener">
+        <img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(host(s[1]))}&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">
+        <div><b>${esc(s[0])}</b><p>${esc(s[2])}</p><small>${esc(host(s[1]))} · ${s[3] ? "Free" : "Free and paid"}</small></div></a>`).join("")}</div>` : "";
+    }).join("") || `<p class="muted">Nothing matches.</p>`;
+  }
+  $("#oq").addEventListener("input", render); $("#free").addEventListener("change", render);
+  $("#cats").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.c; document.querySelectorAll("#cats button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+  render();
+})();
+</script>
+<script src="chat.js" data-site="World Food Atlas" data-repo="enzo-bet/world-food-atlas" data-repo-id="" data-category="General" data-category-id="" defer></script>
+<script src="atlas-links.js" data-site="food" defer></script>
+</body>
+</html>
