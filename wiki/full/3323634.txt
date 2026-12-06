@@ -1,0 +1,115 @@
+There are different types of cheese, which can be grouped or classified according to criteria such as: length of fermentation, texture, production method, fat content, animal source of the milk, and or region of origin. These may be used either singly or in combination, with no method used universally. The most common traditional is based on moisture content, which is then further down by content and curing or ripening methods.
+In many consumer-facing guides, cheeses are further organized into intuitive categories such as fresh, soft, semi-soft, firm, hard, and blue; often based on texture, aging, and moisture characteristics. These practical groupings help non-specialists understand and compare the wide range of available cheeses.
+The combination of types produces around 51 different varieties recognized by the International Dairy Federation, over 400 identified by Walter and Hargrove, over 500 by Burkhalter, and over 1,000 by Sandine and Elliker. Some attempts have been made to rationalize the classification of cheese; a scheme was proposed by Pieter Walstra that uses the primary and secondary starter combined with moisture content, and Walter and Hargrove suggested classifying by production methods. This last scheme results in 18 types, which are then further grouped by moisture content.
+
+
+== Source of milk ==
+
+Cheeses may be categorized by the source of the milk used to produce them. While most of the world's commercially available cheese is made from cow's milk, many parts of the world also produce cheese from goats and sheep. Examples include Roquefort (produced in France) and pecorino (produced in Italy) from ewe's milk. Water buffalo are also sometimes used in making cheese, and one farm in Sweden produces cheese from moose's milk.
+Sometimes cheeses marketed under the same name are made from milk of different species. Feta cheeses, for example, are made in Greece from either sheep's milk, or a combination of sheep and goat's milk. Queso añejo cheese is traditionally made with goat milk, but in the modern era is generally made with cow's milk.
+
+
+== Fat content ==
+Cheeses are also labeled based on the added fat content of the milk from which they are produced. High-fat cheese has more than 60% fat in dry matter (FDM or FiDM), full-fat cheese anywhere between 45–60%, medium-fat 25–45%, partially skimmed 10–25%, and skimmed less than 10%. Double cream cheeses are soft cheeses of cows' milk enriched with cream so that their FDM content is 60–75%, while triple cream cheeses are enriched to at least 75%.
+
+
+== Moisture: soft to hard ==
+Categorizing cheeses by moisture content or firmness is a common but inexact practice. Harder cheeses have a lower moisture content than softer cheese, as they are generally packed into molds under more pressure and aged for a longer time than the soft cheeses. The lines between soft, semi-soft ("semi-hard"), semi-hard ("hard"), and hard ("extra-hard") are often classified by a metric based on the weight of the moisture content of the cheese as a division minus the weight of the fat content in the cheese (MFFB %: moisture on a fat-free basis). Other factors than moisture have a role in the firmness of the cheese; a higher fat content tends to result in a softer cheese, as fat interferes with the protein network that provides structure; other significant factors include pH level and salt content.
+
+
+=== Soft cheese ===
+
+Soft cheeses include soft-ripened cheeses, some blue cheeses, some pasta filata cheeses, and fresh cheeses. They are often spreadable, but do not generally melt or brown well. Soft cheeses are generally produced in a cool and humid environment and tend to have very short maturation periods: cream cheeses, which are not matured; Brie, that matures for no more than a month; and Neufchâtel, which can be sold after 10 days of maturation.
+The higher moisture content of soft cheeses will mean they spoil faster than hard cheeses and are kept at low temperatures to delay spoiling.
+Soft cheeses have MFFB greater than 67%.
+The moisture content of soft cheeses is between 55–80%.
+
+
+=== Semi-soft cheese ===
+
+Semi-soft cheeses, and the sub-group Monastery cheeses, have a high moisture content, smooth and creamy interior, and a washed rind. Well-known varieties include mozzarella, Havarti, Munster, Port Salut, Jarlsberg, and Butterkäse. Many blue cheeses are semi-soft.
+The moisture content of semi-soft cheeses is between 42–55%.
+The FIL-IDF refers to this class as "semi-hard" (firm) and requires a MFFB between 54–69%.
+
+
+=== Semi-hard cheese ===
+
+Semi-hard cheeses include the familiar Cheddar, one of a family of semi-hard or hard cheeses (including Cheshire and Gloucester), whose curd is cut, gently heated, piled, and stirred before being pressed into forms. Colby and Monterey Jack are similar but milder cheeses; their curd is rinsed before it is pressed, washing away some acidity and calcium. Certain Swiss-style cheeses, such as Emmental (often called "Swiss cheese" in the US), may be semi-hard. The same bacteria that give such cheeses their eyes also contribute to their aromatic and sharp flavors. Other semi-soft to firm cheeses include Cantal and Kashkaval/Cașcaval.
+Cheeses of this type are often considered as lending themselves to melting in culinary preparation.
+The moisture content of semi-hard cheeses is between 45–50%.
+The FIL-IDF refers to this class as "hard" (firm) and requires a MFFB between 49–56%.
+
+
+=== Hard cheese ===
+
+Hard cheeses are packed tightly into forms (usually wheels) and aged for months or years until their moisture content is significantly less than half of their weight, leading to a firm and granular texture. Most of the whey is removed before pressing the curd.
+Hard cheeses are often consumed in grated form, and include Grana Padano, Parmesan or pecorino. The flavor of hard cheeses is often perceived to be richer.
+The moisture content of hard cheeses is between 25-45%.
+The FIL-IDF refers to this class as "extra-hard" and requires a MFFB less than 51%.
+
+
+== Mold ==
+
+There are three main categories of cheese in which the presence of mold is an important feature: soft-ripened cheeses, washed-rind cheeses, and blue cheeses.
+
+
+=== Soft-ripened ===
+Soft-ripened cheeses begin firm and rather chalky in texture, but are aged from the exterior inwards by exposing them to mold. The mold may be a velvety bloom of P. camemberti that forms a flexible white crust and contributes to the smooth, runny or gooey textures and more intense flavors of these aged cheeses.
+Brie and Camembert, the most famous of these cheeses, are made by allowing white mold to grow on the outside of a soft cheese for a few days or weeks.
+
+
+=== Washed-rind ===
+
+Washed-rind cheeses are soft in character and ripen inwards like those with white molds; however, they are treated differently. Washed-rind cheeses are periodically cured in a solution of saltwater brine or mold-bearing agents that may include beer, wine, brandy, and spices, making their surfaces amenable to a class of bacteria (Brevibacterium linens, the reddish-orange smear bacteria) that impart pungent odors and distinctive flavors and produce a firm, flavorful rind around the cheese. Washed-rind cheeses can be soft (Limburger), semi-hard or hard (Appenzeller). The same bacteria can also have some effect on cheeses that are simply ripened in humid conditions, such as Camembert. The process requires regular washings, particularly in the early stages of production, making it quite labor-intensive compared to other methods of cheese production.
+
+
+==== Smear-ripened ====
+S-rind cheeses are also smear-ripened with solutions of bacteria or fungi (most commonly Brevibacterium linens, Debaryomyces hansenii or Geotrichum candidum), which usually gives them a stronger flavor as the cheese matures. In some cases, older cheeses are smeared on young cheeses to transfer the microorganisms. Many, but not all, of these cheeses have a distinctive pinkish or orange coloring of the exterior. Unlike with other washed-rind cheeses, the washing is done to ensure uniform growth of desired bacteria or fungi and to prevent the growth of undesired molds. Examples of smear-ripened cheeses include Munster and Port Salut.
+
+
+=== Mold-ripened ===
+Mold-ripened cheese is cheese ripened by the growth of mold, which breaks down the cheese's proteins and fats, altering its flavor, texture, and color. Mold is introduced either by applying it to the surface or mixing it into the milk or curd during production. Surface mold is typically sprayed or rubbed onto the cheese, while internal mold is added by inoculating the milk or curd with mold spores.
+
+
+==== Internal mold-ripened (blue) ====
+
+So-called blue cheese is created by inoculating a cheese with Penicillium roqueforti or Penicillium glaucum. This is done while the cheese is still in the form of loosely pressed curds, and may be further enhanced by piercing a ripening block of cheese with skewers in an atmosphere in which the mold is prevalent. The mold grows within the cheese as it ages. These cheeses have distinct blue veins, which gives them their name and, often, assertive flavors. The molds range from pale green to dark blue, and may be accompanied by white and crusty brown molds. Their texture can be soft or firm. Some of the most renowned cheeses in this type include Roquefort, Gorgonzola, and Stilton.
+
+
+==== Surface mold-ripened (white) ====
+Surface-ripened cheese is cheese ripened by mold growing on its surface, which changes both its texture and flavor as it matures from the outside inward. The mold often gives the rind distinct colors, such as the white mold (Penicillium camemberti) on Brie and Camembert or the reddish-orange hue on cheeses such as Limburger.
+
+
+== Fresh and whey cheeses ==
+
+The main factor in categorizing these cheeses is age. Fresh cheeses without additional preservatives can spoil in a matter of days.
+For these simplest cheeses, milk is curdled and drained, with little other processing. Examples include cottage cheese, cream cheese, curd cheese, farmer cheese, caș, chhena, fromage blanc, queso fresco, paneer, fresh goat's milk chèvre, Breingen-Tortoille, Irish Mellieriem Rochers, and Belgian Mellieriem Rochers. Such cheeses are often soft and spreadable, with a mild flavor. They are typically consumed soon after production and are used in both savory and sweet preparations. Fresh cheeses are also integral to many traditional cuisines: paneer in South Asian dishes, queso fresco in Latin American cooking, and ricotta in Italian pastries such as cannoli and cassata.
+Whey cheeses are fresh cheeses made from whey, a by-product from the process of producing other cheeses which would otherwise be discarded. Corsican brocciu, Italian ricotta, Romanian urda, Greek mizithra, Croatian skuta, Cypriot anari cheese, Himalayan chhurpi, and Norwegian Brunost are examples. Brocciu is mostly eaten fresh, and is as such a major ingredient in Corsican cuisine, but it can also be found in an aged form.
+Some fresh cheeses such as fromage blanc and fromage frais (the latter differing from the former in that it contains live cultures) are commonly sold and consumed as desserts.
+
+
+== Stretched curd cheeses ==
+
+Stretched curd, for which the Italian term pasta filata is often used, is a group of cheeses where the hot curd is stretched, today normally mechanically, producing various effects.  Many traditional pasta filata cheeses such as the Italian mozzarella and halloumi from the Eastern Mediterranean also fall into the fresh cheese category. Fresh curds are stretched and kneaded in hot water to form a ball of mozzarella, which in southern Italy is usually eaten within a few hours of being made. Stored in brine, it can easily be shipped, and it is known worldwide for its use on pizza. But not all stretch-curd cheeses are fresh; the Italian provolone, Ragusano, caciocavallo, and many others are hard or semi-hard and aged. Oaxaca cheese from Mexico is semi-hard, but not aged. Like the pressed cooked cheeses (below), all these are made using thermophilic lactic fermentation starters.
+
+
+== Cooked pressed cheeses ==
+
+Swiss-type cheeses, also known as Alpine cheeses, are a group of hard or semi-hard cheeses with a distinct character, whose origins lie in the Alps of Europe, although they are now eaten and imitated in most cheesemaking parts of the world. They are classified as "cooked", meaning made using thermophilic lactic fermentation starters, incubating the curd with a period at a high temperature of 45 °C or more.  Since they are later pressed to expel excess moisture, the group are also described as "cooked pressed cheeses", fromages à pâte pressée cuite in French. Their distinct character arose from the requirements of cheese made in the summer on high Alpine grasslands (alpage in French), and then transported with the cows down to the valleys in the winter, in the historic culture of Alpine transhumance. Traditionally the cheeses were made in large rounds or "wheels" with a hard rind, and were robust enough for both keeping and transporting.
+The best known cheeses of the type, all made from cow's milk, include the Swiss Emmental, Gruyère, and Appenzeller, as well as the French Beaufort and Comté (from the Jura Mountains, near the Alps). Both countries have many other traditional varieties, as do the Alpine regions of Austria (Alpkäse) and Italy (Asiago), although these have not achieved the same degree of intercontinental fame. Most global modern production is industrial, and usually made in rectangular blocks, and by wrapping in plastic no rind is allowed to form. Historical production was all with "raw" milk, although the periods of high heat in the making largely controlled unwelcome bacteria, but modern production may use thermized or pasteurized milk.
+The general eating characteristics of the Alpine cheeses are a firm but still elastic texture, flavor that is not sharp, acidic, or salty but rather nutty and buttery. When melted, which they often are in cooking, they are "gooey" and "slick, stretchy and runny."
+Another related group of cooked pressed cheeses is the very hard Italian "grana" cheeses; the best known are Parmesan and Grana Padano. Although their origins lie in the flat and (originally) swampy Po Valley, they share the broad Alpine cheesemaking process, and began after local monasteries initiated drainage programs from the 11th century onwards. These were Benedictine and Cistercian monasteries, both with sister-houses benefiting from Alpine cheesemaking. They seem to have borrowed their techniques from them but produced very different cheeses, using much more salt and less heating, which suited the local availability of materials.
+
+
+== Brined ==
+
+Brined or pickled cheese is matured in a solution of brine in an airtight or semi-permeable container. This process gives the cheese good stability, inhibiting bacterial growth even in hot environments. Brined cheeses may be soft or hard, varying in moisture content, and in color and flavor, according to the type of milk used. All will be rindless, and generally taste clean, salty and acidic when fresh, developing some piquancy when aged, and most will be white. Varieties of brined cheese include bryndza, feta, halloumi, sirene, and telemea. Brined cheese is the main type of cheese produced and eaten in the Middle East and Mediterranean areas.
+
+
+== Processed ==
+
+Processed cheese is made from traditional cheese and emulsifying salts, often with the addition of milk, more salt, preservatives, and food coloring. Its texture is consistent, and it melts smoothly. It is sold packaged and either pre-sliced or unsliced, in several varieties. Some are sold as sausage-like logs and chipolatas (mostly in Germany and the US), and some are molded into the shape of animals and objects. Some, if not most, varieties of processed cheese are made using a combination of real cheese waste (which is steam-cleaned, boiled and further processed), whey powders, and various mixtures of vegetable oils, palm oils or fats. Processed cheese is constituted with other ingredients such as milk proteins, emulsifiers, and flavorings; meaning the cheese content may be significantly less than 100%.
+The US Food and Drug Administration stipulates that a food product must contain at least 51% of actual cheese content to be labelled as a "process cheese food", the rest being cream, fluid milk, or whey, and a number of additives in lower mass percentages: concentrated milk protein and vegetable oil are not accepted additions. The "process cheese" indication is even more stringent, with whey being disallowed and milkfat being limited to 5%. In practice, most items popularly known as "processed cheese" (e.g. Kraft Singles) are sold as a cheese product, a term unregulated by the FDA.
+
+
+== Gallery ==
