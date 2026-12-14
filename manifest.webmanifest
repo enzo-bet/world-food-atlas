@@ -1,0 +1,19 @@
+{
+  "name": "World Food Atlas",
+  "short_name": "Food Atlas",
+  "description": "A free guide to the world's food and drink: dishes and national dishes, soups, pasta and noodles, breads and pastries, desserts, cheese, sausages, sauces, street food, coffee, tea, wine, beer, cocktails, cuisines, restaurants and chefs.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
